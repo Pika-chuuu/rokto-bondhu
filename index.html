@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rokto Bondhu – Blood donors across Bangladesh</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap">
+<style>
+:root{--bg:#f7f8fa;--surface:#fff;--ink:#1d2129;--muted:#5d6572;--line:#dfe3e9;--red:#a3192b;--red-ink:#fff;--green:#0a6b4f;--green-bg:#e3f4ec;--warn-bg:#fff4dc;--warn-ink:#6b4b00;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#14161a;--surface:#1d2026;--ink:#eceef2;--muted:#a1a8b3;--line:#333943;--red:#e0586a;--red-ink:#14161a;--green:#5fd0a4;--green-bg:#163328;--warn-bg:#3a2f12;--warn-ink:#f2d58a}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#14161a;--surface:#1d2026;--ink:#eceef2;--muted:#a1a8b3;--line:#333943;--red:#e0586a;--red-ink:#14161a;--green:#5fd0a4;--green-bg:#163328;--warn-bg:#3a2f12;--warn-ink:#f2d58a}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 "Hind Siliguri",system-ui,-apple-system,"Segoe UI",sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--surface);z-index:10}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+header{background:var(--surface);border-bottom:1px solid var(--line);position:sticky;top:env(safe-area-inset-top,0px);z-index:5}
+.bar{max-width:960px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.brand{font-weight:700;font-size:20px;text-decoration:none;color:var(--red)}
+nav{display:flex;gap:4px}
+nav a{padding:8px 14px;border-radius:8px;text-decoration:none;font-weight:500;color:var(--muted)}
+nav a[aria-current="page"]{background:var(--red);color:var(--red-ink)}
+main{max-width:960px;margin:0 auto;padding:24px 20px 56px}
+.notice{background:var(--warn-bg);color:var(--warn-ink);padding:10px 14px;border-radius:8px;font-size:15px;margin-bottom:24px}
+h1{font-size:clamp(30px,6vw,48px);line-height:1.12;margin:0 0 12px;font-weight:700;letter-spacing:-.01em;max-width:18ch}
+h2{font-size:26px;margin:0 0 6px}
+.lead{color:var(--muted);max-width:56ch;margin:0 0 24px}
+.groups{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:0 0 24px;padding:0;list-style:none}
+.groups button{width:100%;font:inherit;background:var(--surface);color:var(--ink);border:2px solid var(--line);border-radius:12px;padding:14px 8px;cursor:pointer;text-align:center}
+.groups button:hover{border-color:var(--red)}
+.groups strong{display:block;font-size:30px;line-height:1.1;color:var(--red)}
+.groups span{font-size:14px;color:var(--muted)}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn{font:inherit;font-weight:600;padding:12px 22px;border-radius:10px;border:2px solid var(--red);background:var(--red);color:var(--red-ink);cursor:pointer;text-decoration:none;display:inline-block}
+.btn.alt{background:transparent;color:var(--red)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:24px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.full{grid-column:1/-1}
+label{display:block;font-weight:600;font-size:15px;margin-bottom:4px}
+input,select,textarea{width:100%;font:inherit;padding:10px 12px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+.err{color:var(--red);font-size:14px;min-height:0;margin:2px 0 0}
+.row{display:flex;gap:8px}
+.row .btn{white-space:nowrap;padding:8px 14px}
+.check{display:flex;gap:10px;align-items:flex-start;font-weight:400}
+.check input{width:20px;height:20px;margin-top:4px;flex:none}
+.hint{font-size:14px;color:var(--muted);margin:4px 0 0}
+.result{margin-top:20px;background:var(--green-bg);color:var(--ink);border-left:5px solid var(--green);padding:16px 18px;border-radius:8px}
+.result.none{background:var(--warn-bg);border-color:var(--warn-ink)}
+.sms{font-size:15px;background:var(--surface);border:1px dashed var(--line);border-radius:8px;padding:10px 12px;margin-top:10px}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+[hidden]{display:none!important}
+@media(max-width:620px){.grid{grid-template-columns:1fr}.groups{grid-template-columns:repeat(4,1fr);gap:6px}.groups strong{font-size:22px}}
+</style>
+</head>
+<body>
+<header><div class="bar">
+<a class="brand" href="#home">🩸 Rokto Bondhu</a>
+<nav aria-label="Main"><a href="#home">Home</a><a href="#donate">Become a donor</a><a href="#request">Request blood</a></nav>
+</div></header>
+<main>
+
+<section id="home" data-view>
+<h1>Find a blood donor in your district, fast.</h1>
+<p class="lead">Donors register once with their district and upazila. When a patient needs blood, matching donors nearby get a text message.</p>
+<p class="hint" style="margin-bottom:8px">Registered donors by blood group. Tap a group to request it.</p>
+<ul class="groups" id="tiles"></ul>
+<div class="cta"><a class="btn" href="#request">Request blood</a><a class="btn alt" href="#donate">Become a donor</a></div>
+</section>
+
+<section id="donate" data-view hidden>
+<h2>Become a blood donor</h2>
+<p class="lead">Takes about two minutes. Your phone number is never shown publicly; it is used only to text you when someone near you needs your blood group.</p>
+<form class="card" id="donorForm" novalidate>
+<input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+<div class="grid">
+<div><label for="dDistrict">District</label><select id="dDistrict" required></select><p class="err" data-for="dDistrict"></p></div>
+<div><label for="dUpa">Upazila / area</label><span id="dUpaWrap"></span><p class="err" data-for="dUpa"></p></div>
+<div><label for="dName">Full name</label><input id="dName" autocomplete="name" required><p class="err" data-for="dName"></p></div>
+<div><label for="dPhone">Mobile number</label><input id="dPhone" inputmode="tel" placeholder="01XXXXXXXXX" autocomplete="tel" required><p class="err" data-for="dPhone"></p></div>
+<div class="full"><label for="dAddr">Address</label><input id="dAddr" autocomplete="street-address" required><p class="err" data-for="dAddr"></p></div>
+<div><label for="dGroup">Blood group</label><select id="dGroup" required></select><p class="err" data-for="dGroup"></p></div>
+<div><label for="dLast">Last blood donation</label><input type="date" id="dLast"><label class="check" style="margin-top:8px"><input type="checkbox" id="dNever">I have never donated</label><p class="err" data-for="dLast"></p></div>
+<div class="full"><label class="check"><input type="checkbox" id="dConsent">I agree to be contacted by text message when a patient near me needs my blood group, and I confirm I am 18 or older and healthy enough to donate.</label><p class="err" data-for="dConsent"></p></div>
+</div>
+<p style="margin:20px 0 0"><button class="btn" type="submit">Register as donor</button></p>
+<div class="result" id="dDone" hidden></div>
+</form>
+</section>
+
+<section id="request" data-view hidden>
+<h2>Request blood</h2>
+<p class="lead">Fill in the patient’s details. Every eligible donor with the same blood group in the selected district receives a text message.</p>
+<form class="card" id="reqForm" novalidate>
+<input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+<div class="grid">
+<div><label for="rDistrict">District</label><select id="rDistrict" required></select><p class="err" data-for="rDistrict"></p></div>
+<div><label for="rUpa">Upazila / area</label><span id="rUpaWrap"></span><p class="err" data-for="rUpa"></p></div>
+<div><label for="rName">Patient name</label><input id="rName" required><p class="err" data-for="rName"></p></div>
+<div><label for="rGroup">Blood group needed</label><select id="rGroup" required></select><p class="err" data-for="rGroup"></p></div>
+<div class="full"><label for="rHosp">Hospital name</label>
+<div class="row"><input id="rHosp" list="hospitals" placeholder="Select a district, then type the hospital name" required><button type="button" class="btn alt" id="mapBtn">View on Google Maps</button></div>
+<datalist id="hospitals"></datalist>
+<p class="hint">Pick from the list or type your own. “View on Google Maps” opens the hospital so you can confirm the exact location.</p><p class="err" data-for="rHosp"></p></div>
+<div><label for="rDate">Needed on</label><input type="date" id="rDate" required><p class="err" data-for="rDate"></p></div>
+<div><label for="rTime">Needed by (time)</label><input type="time" id="rTime" required><p class="err" data-for="rTime"></p></div>
+<div class="full"><label for="rPhone">Contact number</label><input id="rPhone" inputmode="tel" placeholder="01XXXXXXXXX" required><p class="err" data-for="rPhone"></p></div>
+</div>
+<p style="margin:20px 0 0"><button class="btn" type="submit">Send blood request</button></p>
+<div class="result" id="rDone" hidden></div>
+</form>
+</section>
+</main>
+
+<script>
+var GROUPS=["A+","A-","B+","B-","O+","O-","AB+","AB-"];
+var DISTRICTS="Bagerhat,Bandarban,Barguna,Barishal,Bhola,Bogura,Brahmanbaria,Chandpur,Chapainawabganj,Chattogram,Chuadanga,Cox’s Bazar,Cumilla,Dhaka,Dinajpur,Faridpur,Feni,Gaibandha,Gazipur,Gopalganj,Habiganj,Jamalpur,Jashore,Jhalokati,Jhenaidah,Joypurhat,Khagrachhari,Khulna,Kishoreganj,Kurigram,Kushtia,Lakshmipur,Lalmonirhat,Madaripur,Magura,Manikganj,Meherpur,Moulvibazar,Munshiganj,Mymensingh,Naogaon,Narail,Narayanganj,Narsingdi,Natore,Netrokona,Nilphamari,Noakhali,Pabna,Panchagarh,Patuakhali,Pirojpur,Rajbari,Rajshahi,Rangamati,Rangpur,Satkhira,Shariatpur,Sherpur,Sirajganj,Sunamganj,Sylhet,Tangail,Thakurgaon".split(",");
+// Upazilas for every district. City entries are added for the larger cities.
+var UPA={
+"Bagerhat":"Bagerhat Sadar,Chitalmari,Fakirhat,Kachua,Mollahat,Mongla,Morrelganj,Rampal,Sarankhola",
+"Bandarban":"Bandarban Sadar,Alikadam,Lama,Naikhongchhari,Rowangchhari,Ruma,Thanchi",
+"Barguna":"Barguna Sadar,Amtali,Bamna,Betagi,Patharghata,Taltali",
+"Bhola":"Bhola Sadar,Burhanuddin,Char Fasson,Daulatkhan,Lalmohan,Manpura,Tazumuddin",
+"Bogura":"Bogura Sadar,Adamdighi,Dhunat,Dhupchanchia,Gabtali,Kahaloo,Nandigram,Sariakandi,Shajahanpur,Sherpur,Shibganj,Sonatala",
+"Brahmanbaria":"Brahmanbaria Sadar,Akhaura,Ashuganj,Bancharampur,Bijoynagar,Kasba,Nabinagar,Nasirnagar,Sarail",
+"Chandpur":"Chandpur Sadar,Faridganj,Haimchar,Haziganj,Kachua,Matlab Dakshin,Matlab Uttar,Shahrasti",
+"Chapainawabganj":"Chapainawabganj Sadar,Bholahat,Gomastapur,Nachole,Shibganj",
+"Chuadanga":"Chuadanga Sadar,Alamdanga,Damurhuda,Jibannagar",
+"Cox’s Bazar":"Cox’s Bazar Sadar,Chakaria,Eidgaon,Kutubdia,Maheshkhali,Pekua,Ramu,Teknaf,Ukhia",
+"Dinajpur":"Dinajpur Sadar,Birampur,Birganj,Biral,Bochaganj,Chirirbandar,Fulbari,Ghoraghat,Hakimpur,Kaharole,Khansama,Nawabganj,Parbatipur",
+"Faridpur":"Faridpur Sadar,Alfadanga,Bhanga,Boalmari,Charbhadrasan,Madhukhali,Nagarkanda,Sadarpur,Saltha",
+"Feni":"Feni Sadar,Chhagalnaiya,Daganbhuiyan,Fulgazi,Parshuram,Sonagazi",
+"Gaibandha":"Gaibandha Sadar,Fulchhari,Gobindaganj,Palashbari,Sadullapur,Saghata,Sundarganj",
+"Gopalganj":"Gopalganj Sadar,Kashiani,Kotalipara,Muksudpur,Tungipara",
+"Habiganj":"Habiganj Sadar,Ajmiriganj,Bahubal,Baniachong,Chunarughat,Lakhai,Madhabpur,Nabiganj,Shaistaganj",
+"Jamalpur":"Jamalpur Sadar,Bakshiganj,Dewanganj,Islampur,Madarganj,Melandaha,Sarishabari",
+"Jashore":"Jashore Sadar,Abhaynagar,Bagherpara,Chaugachha,Jhikargachha,Keshabpur,Manirampur,Sharsha",
+"Jhalokati":"Jhalokati Sadar,Kathalia,Nalchity,Rajapur",
+"Jhenaidah":"Jhenaidah Sadar,Harinakunda,Kaliganj,Kotchandpur,Maheshpur,Shailkupa",
+"Joypurhat":"Joypurhat Sadar,Akkelpur,Kalai,Khetlal,Panchbibi",
+"Khagrachhari":"Khagrachhari Sadar,Dighinala,Guimara,Lakshmichhari,Mahalchhari,Manikchhari,Matiranga,Panchhari,Ramgarh",
+"Kishoreganj":"Kishoreganj Sadar,Austagram,Bajitpur,Bhairab,Hossainpur,Itna,Karimganj,Katiadi,Kuliarchar,Mithamain,Nikli,Pakundia,Tarail",
+"Kurigram":"Kurigram Sadar,Bhurungamari,Char Rajibpur,Chilmari,Nageshwari,Phulbari,Rajarhat,Raomari,Ulipur",
+"Kushtia":"Kushtia Sadar,Bheramara,Daulatpur,Khoksa,Kumarkhali,Mirpur",
+"Lakshmipur":"Lakshmipur Sadar,Kamalnagar,Raipur,Ramganj,Ramgati",
+"Lalmonirhat":"Lalmonirhat Sadar,Aditmari,Hatibandha,Kaliganj,Patgram",
+"Madaripur":"Madaripur Sadar,Dasar,Kalkini,Rajoir,Shibchar",
+"Magura":"Magura Sadar,Mohammadpur,Shalikha,Sreepur",
+"Manikganj":"Manikganj Sadar,Daulatpur,Ghior,Harirampur,Saturia,Shivalaya,Singair",
+"Meherpur":"Meherpur Sadar,Gangni,Mujibnagar",
+"Moulvibazar":"Moulvibazar Sadar,Barlekha,Juri,Kamalganj,Kulaura,Rajnagar,Sreemangal",
+"Munshiganj":"Munshiganj Sadar,Gazaria,Lohajang,Sirajdikhan,Sreenagar,Tongibari",
+"Naogaon":"Naogaon Sadar,Atrai,Badalgachhi,Dhamoirhat,Manda,Mohadevpur,Niamatpur,Patnitala,Porsha,Raninagar,Sapahar",
+"Narail":"Narail Sadar,Kalia,Lohagara",
+"Narsingdi":"Narsingdi Sadar,Belabo,Monohardi,Palash,Raipura,Shibpur",
+"Natore":"Natore Sadar,Bagatipara,Baraigram,Gurudaspur,Lalpur,Naldanga,Singra",
+"Netrokona":"Netrokona Sadar,Atpara,Barhatta,Durgapur,Kalmakanda,Kendua,Khaliajuri,Madan,Mohanganj,Purbadhala",
+"Nilphamari":"Nilphamari Sadar,Dimla,Domar,Jaldhaka,Kishoreganj,Saidpur",
+"Noakhali":"Noakhali Sadar,Begumganj,Chatkhil,Companiganj,Hatiya,Kabirhat,Senbagh,Sonaimuri,Subarnachar",
+"Pabna":"Pabna Sadar,Atgharia,Bera,Bhangura,Chatmohar,Faridpur,Ishwardi,Santhia,Sujanagar",
+"Panchagarh":"Panchagarh Sadar,Atwari,Boda,Debiganj,Tetulia",
+"Patuakhali":"Patuakhali Sadar,Bauphal,Dashmina,Dumki,Galachipa,Kalapara,Mirzaganj,Rangabali",
+"Pirojpur":"Pirojpur Sadar,Bhandaria,Kawkhali,Mathbaria,Nazirpur,Nesarabad,Zianagar",
+"Rajbari":"Rajbari Sadar,Baliakandi,Goalanda,Kalukhali,Pangsha",
+"Rangamati":"Rangamati Sadar,Baghaichhari,Barkal,Belaichhari,Juraichhari,Kaptai,Kawkhali,Langadu,Naniarchar,Rajasthali",
+"Satkhira":"Satkhira Sadar,Assasuni,Debhata,Kalaroa,Kaliganj,Shyamnagar,Tala",
+"Shariatpur":"Shariatpur Sadar,Bhedarganj,Damudya,Gosairhat,Naria,Zanjira",
+"Sherpur":"Sherpur Sadar,Jhenaigati,Nakla,Nalitabari,Sreebardi",
+"Sirajganj":"Sirajganj Sadar,Belkuchi,Chauhali,Kamarkhanda,Kazipur,Raiganj,Shahjadpur,Tarash,Ullahpara",
+"Sunamganj":"Sunamganj Sadar,Bishwamvarpur,Chhatak,Dakshin Sunamganj,Derai,Dharampasha,Dowarabazar,Jagannathpur,Jamalganj,Madhyanagar,Sulla,Tahirpur",
+"Tangail":"Tangail Sadar,Basail,Bhuapur,Delduar,Dhanbari,Ghatail,Gopalpur,Kalihati,Madhupur,Mirzapur,Nagarpur,Sakhipur",
+"Thakurgaon":"Thakurgaon Sadar,Baliadangi,Haripur,Pirganj,Ranisankail",
+"Dhaka":"Dhaka City,Savar,Keraniganj,Dhamrai,Dohar,Nawabganj",
+"Gazipur":"Gazipur City,Tongi,Kaliakair,Kaliganj,Kapasia,Sreepur",
+"Narayanganj":"Narayanganj City,Araihazar,Bandar,Rupganj,Sonargaon",
+"Chattogram":"Chattogram City,Anwara,Banshkhali,Boalkhali,Chandanaish,Fatikchhari,Hathazari,Lohagara,Mirsharai,Patiya,Rangunia,Raozan,Sandwip,Satkania,Sitakunda",
+"Cumilla":"Cumilla Adarsha Sadar,Cumilla Sadar Dakshin,Barura,Brahmanpara,Burichang,Chandina,Chauddagram,Daudkandi,Debidwar,Homna,Laksam,Lalmai,Meghna,Monoharganj,Muradnagar,Nangalkot,Titas",
+"Sylhet":"Sylhet City,Balaganj,Beanibazar,Bishwanath,Companiganj,Dakshin Surma,Osmani Nagar,Fenchuganj,Golapganj,Gowainghat,Jaintiapur,Kanaighat,Zakiganj",
+"Rajshahi":"Rajshahi City,Bagha,Bagmara,Charghat,Durgapur,Godagari,Mohanpur,Paba,Puthia,Tanore",
+"Khulna":"Khulna City,Batiaghata,Dacope,Dumuria,Dighalia,Koyra,Paikgachha,Phultala,Rupsha,Terokhada",
+"Barishal":"Barishal City,Agailjhara,Babuganj,Bakerganj,Banaripara,Gauronadi,Hizla,Mehendiganj,Muladi,Wazirpur",
+"Rangpur":"Rangpur City,Badarganj,Gangachara,Kaunia,Mithapukur,Pirgachha,Pirganj,Taraganj",
+"Mymensingh":"Mymensingh City,Bhaluka,Dhobaura,Fulbaria,Gaffargaon,Gauripur,Haluaghat,Ishwarganj,Muktagachha,Nandail,Phulpur,Tara Khanda,Trishal"};
+// Named hospitals by district. Every district also gets its Sadar (district) hospital and one Upazila Health Complex per upazila, generated from the upazila list.
+var HOSP={
+"Dhaka":"Dhaka Medical College Hospital,Sir Salimullah Medical College Mitford Hospital,Shaheed Suhrawardy Medical College Hospital,Bangabandhu Sheikh Mujib Medical University (BSMMU),Mugda Medical College Hospital,Kurmitola General Hospital,Combined Military Hospital (CMH) Dhaka,National Institute of Cardiovascular Diseases (NICVD),National Institute of Neurosciences and Hospital,National Institute of Kidney Diseases and Urology,National Institute of Traumatology and Orthopaedic Rehabilitation (NITOR),National Institute of Cancer Research and Hospital,National Institute of Mental Health,Dhaka Shishu Hospital,Sheikh Hasina National Institute of Burn and Plastic Surgery,Square Hospital,United Hospital Gulshan,Evercare Hospital Dhaka,Labaid Specialized Hospital,Popular Medical College Hospital,Ibn Sina Hospital Dhanmondi,Central Hospital Dhanmondi,Green Life Medical College Hospital,Samorita Hospital,BIRDEM General Hospital,Ad-din Women’s Medical College Hospital,Holy Family Red Crescent Medical College Hospital,Uttara Adhunik Medical College Hospital,Monowara Hospital,Dhaka Community Hospital,Anwer Khan Modern Medical College Hospital,Shahabuddin Medical College Hospital,Asgar Ali Hospital,Aichi Hospital,Delta Hospital,Enam Medical College Hospital Savar,CRP Savar,Gonoshasthaya Nagar Hospital Savar",
+"Gazipur":"Shaheed Tajuddin Ahmad Medical College Hospital",
+"Narayanganj":"Narayanganj 300 Bed General Hospital",
+"Chattogram":"Chattogram Medical College Hospital,Chattogram General Hospital,Chattogram Maa-O-Shishu Hospital,Combined Military Hospital (CMH) Chattogram,Evercare Hospital Chattogram,Parkview Hospital,Imperial Hospital Chattogram,Epic Health Care,Max Hospital Chattogram,CSCR Hospital,Chattogram Metropolitan Hospital,Southern Medical College Hospital,Marine City Medical College Hospital,Chattogram Eye Infirmary and Training Complex",
+"Cumilla":"Cumilla Medical College Hospital,Combined Military Hospital (CMH) Cumilla",
+"Sylhet":"Sylhet MAG Osmani Medical College Hospital,Sylhet Women’s Medical College Hospital,Jalalabad Ragib-Rabeya Medical College Hospital,North East Medical College Hospital,Mount Adora Hospital,Combined Military Hospital (CMH) Sylhet",
+"Rajshahi":"Rajshahi Medical College Hospital,Islami Bank Medical College Hospital,Combined Military Hospital (CMH) Rajshahi",
+"Khulna":"Khulna Medical College Hospital,Gazi Medical College Hospital,Khulna City Medical College Hospital,Shaheed Sheikh Abu Naser Specialised Hospital",
+"Barishal":"Sher-e-Bangla Medical College Hospital",
+"Rangpur":"Rangpur Medical College Hospital,Rangpur Community Medical College Hospital,Combined Military Hospital (CMH) Rangpur",
+"Mymensingh":"Mymensingh Medical College Hospital,Community Based Medical College Hospital",
+"Bogura":"Shaheed Ziaur Rahman Medical College Hospital,Mohammad Ali Hospital,Combined Military Hospital (CMH) Bogura",
+"Dinajpur":"M Abdur Rahim Medical College Hospital",
+"Faridpur":"Faridpur Medical College Hospital",
+"Pabna":"Pabna Medical College Hospital",
+"Tangail":"Tangail Medical College Hospital,Kumudini Women’s Medical College Hospital",
+"Kushtia":"Kushtia Medical College Hospital",
+"Jashore":"Jashore Medical College Hospital,Combined Military Hospital (CMH) Jashore",
+"Cox’s Bazar":"Cox’s Bazar Medical College Hospital",
+"Noakhali":"Noakhali Medical College Hospital",
+"Patuakhali":"Patuakhali Medical College Hospital",
+"Habiganj":"Habiganj Medical College Hospital",
+"Jamalpur":"Sheikh Hasina Medical College Hospital",
+"Satkhira":"Satkhira Medical College Hospital",
+"Gopalganj":"Sheikh Sayera Khatun Medical College Hospital",
+"Sirajganj":"Shaheed M Monsur Ali Medical College Hospital",
+"Kishoreganj":"Jahurul Islam Medical College Hospital",
+"Meherpur":"Meherpur Medical College Hospital",
+"Rangamati":"Rangamati General Hospital"};
+function hospList(d){
+  var out=HOSP[d]?HOSP[d].split(","):[];
+  if(d!=="Dhaka"&&d!=="Chattogram")out.push(d+" District Sadar Hospital");
+  (UPA[d]||"").split(",").forEach(function(u){if(u&&!/City|Sadar|Tongi/.test(u))out.push(u+" Upazila Health Complex")});
+  return out;
+}
+function hospFill(){
+  var d=$("rDistrict").value,dl=$("hospitals");dl.innerHTML="";if(!d)return;
+  hospList(d).forEach(function(h){var o=document.createElement("option");o.value=h;dl.appendChild(o)});
+}
+var $=function(i){return document.getElementById(i)};
+var SB_URL="https://wxwgnrmeubzkfxgahtad.supabase.co",SB_KEY="sb_publishable_64KUnkjyK4FYsk0CBc927g_uL9DS0cy";
+function sb(path,body,minimal){
+  var h={"apikey":SB_KEY,"Content-Type":"application/json"};if(minimal)h["Prefer"]="return=minimal";
+  return fetch(SB_URL+"/rest/v1/"+path,{method:"POST",headers:h,body:JSON.stringify(body)});
+}
+function show(id,msg,ok){var r=$(id);r.hidden=false;r.className="result"+(ok?"":" none");r.textContent=msg;r.scrollIntoView({behavior:"smooth",block:"nearest"})}
+function opts(sel,list,ph){sel.innerHTML="";var o=document.createElement("option");o.value="";o.textContent=ph;sel.appendChild(o);list.forEach(function(v){var x=document.createElement("option");x.value=v;x.textContent=v;sel.appendChild(x)})}
+function upaField(prefix){
+  var d=$(prefix+"District").value,w=$(prefix+"UpaWrap"),id=prefix+"Upa",el;
+  if(UPA[d]){el=document.createElement("select");el.id=id;opts(el,UPA[d].split(","),"Select upazila / area")}
+  else{el=document.createElement("input");el.id=id;el.placeholder=d?"Type your upazila or area":"Select a district first";el.disabled=!d}
+  w.innerHTML="";w.appendChild(el);
+}
+function setErr(id,msg){var p=document.querySelector('.err[data-for="'+id+'"]');if(p)p.textContent=msg||""}
+function need(id,msg){var el=$(id),v=el.type==="checkbox"?el.checked:el.value.trim();setErr(id,v?"":msg);return !!v}
+var PHONE=/^(?:\+?88)?01[3-9]\d{8}$/;
+function phoneOk(id){var v=$(id).value.replace(/[\s-]/g,"");var ok=PHONE.test(v);setErr(id,ok?"":"Enter a valid Bangladeshi mobile number, like 017XXXXXXXX.");return ok}
+function norm(p){return p.replace(/[\s-]/g,"").replace(/^\+?88/,"")}
+function daysSince(s){return s?Math.floor((Date.now()-new Date(s).getTime())/864e5):9999}
+function tiles(){
+  var ul=$("tiles"),counts={};
+  function draw(){ul.innerHTML="";GROUPS.forEach(function(g){var n=counts[g]||0,li=document.createElement("li"),b=document.createElement("button");b.type="button";
+    b.innerHTML="<strong></strong><span></span>";b.querySelector("strong").textContent=g;b.querySelector("span").textContent=n+(n===1?" donor":" donors");
+    b.onclick=function(){$("rGroup").value=g;location.hash="request"};li.appendChild(b);ul.appendChild(li)})}
+  draw();
+  sb("rpc/donor_counts",{}).then(function(r){return r.ok?r.json():[]}).then(function(rows){rows.forEach(function(x){counts[x.blood_group]=Number(x.total)});draw()}).catch(function(){});
+}
+function route(){
+  var h=(location.hash||"#home").slice(1);if(!$(h))h="home";
+  document.querySelectorAll("[data-view]").forEach(function(s){s.hidden=s.id!==h});
+  document.querySelectorAll("nav a").forEach(function(a){a.getAttribute("href")==="#"+h?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current")});
+  if(h==="home")tiles();window.scrollTo(0,0);
+}
+function init(){
+  ["dDistrict","rDistrict"].forEach(function(i){opts($(i),DISTRICTS,"Select district")});
+  ["dGroup","rGroup"].forEach(function(i){opts($(i),GROUPS,"Select blood group")});
+  hospFill();
+  upaField("d");upaField("r");
+  $("dDistrict").onchange=function(){upaField("d")};$("rDistrict").onchange=function(){upaField("r");hospFill()};
+  var today=new Date().toISOString().slice(0,10);$("dLast").max=today;$("rDate").min=today;
+  $("dNever").onchange=function(){$("dLast").disabled=this.checked;if(this.checked)$("dLast").value=""};
+  $("mapBtn").onclick=function(){var q=$("rHosp").value.trim();if(!q){setErr("rHosp","Enter a hospital name first.");return}
+    var d=$("rDistrict").value;window.open("https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(q+(d?", "+d:"")+", Bangladesh"),"_blank","noopener")};
+  $("donorForm").addEventListener("submit",async function(e){e.preventDefault();var f=e.target;if(f.website.value)return;
+    var ok=[need("dDistrict","Select your district."),need("dUpa","Select or enter your upazila / area."),need("dName","Enter your full name."),phoneOk("dPhone"),need("dAddr","Enter your address."),need("dGroup","Select your blood group.")];
+    var last=$("dLast").value;
+    if(!$("dNever").checked&&!last){setErr("dLast","Pick the date, or tick \u201cI have never donated\u201d.");ok.push(false)}else setErr("dLast","");
+    ok.push(need("dConsent","Tick the box to confirm your consent."));
+    if(ok.indexOf(false)>-1)return;
+    var btn=f.querySelector("button[type=submit]");btn.disabled=true;
+    try{
+      var r=await sb("donors",{district:$("dDistrict").value,upazila:$("dUpa").value.trim(),name:$("dName").value.trim(),phone:norm($("dPhone").value),address:$("dAddr").value.trim(),blood_group:$("dGroup").value,last_donated:$("dNever").checked?null:last,consent:true},true);
+      if(r.ok){show("dDone","Thank you, "+$("dName").value.trim()+". You are registered as a "+$("dGroup").value+" donor in "+$("dDistrict").value+". We will text you when someone nearby needs your blood group.",true);f.reset();upaField("d");$("dLast").disabled=false}
+      else{var j={};try{j=await r.json()}catch(x){}
+        show("dDone",j.code==="23505"?"This mobile number is already registered as a donor.":"We could not save your details. Please check them and try again.",false)}
+    }catch(x){show("dDone","No internet connection. Please try again.",false)}
+    btn.disabled=false;
+  });
+  $("reqForm").addEventListener("submit",async function(e){e.preventDefault();var f=e.target;if(f.website.value)return;
+    var ok=[need("rDistrict","Select the district."),need("rUpa","Select or enter the upazila / area."),need("rName","Enter the patient\u2019s name."),need("rGroup","Select the blood group."),need("rHosp","Enter the hospital name."),need("rDate","Pick the date."),need("rTime","Pick the time."),phoneOk("rPhone")];
+    if(ok.indexOf(false)>-1)return;
+    var btn=f.querySelector("button[type=submit]");btn.disabled=true;
+    try{
+      var r=await sb("requests",{district:$("rDistrict").value,upazila:$("rUpa").value.trim(),patient_name:$("rName").value.trim(),blood_group:$("rGroup").value,hospital:$("rHosp").value.trim(),needed_on:$("rDate").value,needed_time:$("rTime").value,contact_phone:norm($("rPhone").value)},true);
+      if(r.ok){show("rDone","Your request has been received. Eligible "+$("rGroup").value+" donors in "+$("rDistrict").value+" will be notified by text message. Please keep your phone nearby: "+norm($("rPhone").value)+".",true);f.reset();upaField("r");hospFill()}
+      else show("rDone","We could not send your request. Please check the details and try again.",false);
+    }catch(x){show("rDone","No internet connection. Please try again.",false)}
+    btn.disabled=false;
+  });
+  window.addEventListener("hashchange",route);route();
+}
+init();
+</script>
+</body>
+</html>
